@@ -1,0 +1,6 @@
+/* You can keep Vite’s default; minimal reset here */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, Segoe UI, Roboto, Arial, sans-serif; }
+
